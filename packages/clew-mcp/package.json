@@ -16,12 +16,12 @@
   "dependencies": {
     "@clew-ops/core": "workspace:*",
     "@clew-ops/schema": "workspace:*",
-    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@modelcontextprotocol/sdk": "^1.30.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
     "typescript": "^6.0.3",
-    "vitest": "^4.1.7"
+    "vitest": "^4.1.10"
   },
   "private": false,
   "publishConfig": {
